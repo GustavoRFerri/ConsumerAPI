@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-Consumer.Service-30fd6e27-8c74-467f-862e-ab70ba9fed4d</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="confluent.kafka" Version="2.11.0" />
+    <PackageReference Include="microsoft.entityframeworkcore.sqlserver" Version="9.0.8" />
+    <PackageReference Include="microsoft.entityframeworkcore.tools" Version="9.0.8">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Consumer.DataBase\Consumer.DataBase.csproj" />
+    <ProjectReference Include="..\Consumer.Shared\Consumer.Shared.csproj" />
+  </ItemGroup>
+</Project>
